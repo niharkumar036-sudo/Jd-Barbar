@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JD Barber</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: black;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid gold;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    margin: 0;
+    color: gold;
+    font-size: 30px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 45px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: gold;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-box {
+    width: 250px;
+    padding: 25px;
+    background: #1c1c1c;
+    border: 1px solid gold;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: scale(1.05);
+    background: #222;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 250px;
+    border-radius: 10px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* CONTACT */
+#contact p {
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 20px;
+    border-top: 1px solid gold;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .service-box {
+        width: 90%;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💈 JD Barber 💈</h1>
+</header>
+
+<div class="hero">
+    <div>
+        <h2>Sharp Look, Perfect Style</h2>
+        <a href="#contact" class="btn">Book Now</a>
+    </div>
+</div>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">✂️ Hair Cut</div>
+        <div class="service-box">🧔 Beard Styling</div>
+        <div class="service-box">🔥 Hair Spa</div>
+        <div class="service-box">💆 Head Massage</div>
+    </div>
+</section>
+
+<section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Panipat, Haryana</p>
+    <p>📞 9306453278</p>
+    <a href="https://wa.me/919306453278" class="btn">WhatsApp Booking</a>
+</section>
+
+<footer>
+    <p>© 2026 JD Barber | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
